@@ -1,0 +1,8 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1775049352
+cenário.jpg::CompressedTexture2D::2738694986424109281::1772630243::1772630243::1::::<><><>0<>0<>76aff2edc18b96af4345b90cda5751bd<>res://.godot/imported/cenário.jpg-5dd3a5a544d9b8d4e660d0b7a4f084ff.ctex::
+character_body_2d.gd::GDScript::1093612275250625484::1772710402::0::1::::<>CharacterBody2D<><>0<>0<><>::
+download-removebg-preview.png::CompressedTexture2D::1712102851648883979::1772630444::1772630444::1::::<><><>0<>0<>1797fb86c86aa0a7ef50820a53e9de94<>res://.godot/imported/download-removebg-preview.png-6f0a8082229ddae43588b68a9249e2de.ctex::
+icon.svg::CompressedTexture2D::4755066624773594143::1772453746::1772453751::1::::<><><>0<>0<>db75e51e4e7fc5e1aae25e0e69aef620<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+node_2d.tscn::PackedScene::6359923072077681571::1772710500::0::1::::<><><>0<>0<><>::uid://bfav52xeyvh4d::::res://cenário.jpg<>uid://ynmc35w1btn4::::res://download-removebg-preview.png
+sprite_2d_2.gd::GDScript::2912972891509362192::1772631628::0::1::::<>RefCounted<><>0<>0<><>::
